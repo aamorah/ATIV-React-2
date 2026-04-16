@@ -1,0 +1,106 @@
+.app-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+header h1 {
+  font-family: 'Orbitron', sans-serif;
+  color: #4cc9f0;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(76, 201, 240, 0.5);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #90e0ef;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* Estrutura do Grid */
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+/* Formulário */
+.form-section {
+  max-width: 600px;
+  margin: 0 auto;
+  padding-top: 40px;
+}
+
+.glass-form {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  color: #4cc9f0;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.input-group input, .input-group textarea {
+  background: rgba(0, 8, 20, 0.5);
+  border: 1px solid rgba(76, 201, 240, 0.2);
+  border-radius: 10px;
+  padding: 12px;
+  color: #fff;
+  outline: none;
+}
+
+.btn-neon {
+  width: 100%;
+  background: linear-gradient(45deg, #0077b6, #4cc9f0);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* Animações Globais (Loading e Títulos) */
+.loading-text {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  color: #4cc9f0;
+  text-align: center;
+  animation: ocean-pulse 2s infinite ease-in-out;
+}
+
+@keyframes ocean-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(0.95); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+
+@keyframes tracking-in-expand-fwd-top {
+  0% { letter-spacing: -0.5em; opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.tracking-in-expand-fwd-top {
+  animation: tracking-in-expand-fwd-top 0.8s ease both;
+}
